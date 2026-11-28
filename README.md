@@ -1,1 +1,5 @@
 # commitrc
+
+## License
+
+[MIT](LICENSE)
